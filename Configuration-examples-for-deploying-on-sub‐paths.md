@@ -1,6 +1,6 @@
 Some users might want to deploy multiple applications in addition to Self Host Planning Poker on the same domain, but on different paths.
 
-Say for example that you want to deploy Self Host Planning Poker and FreshRSS on `https://example.tld/poker/` and `https://example.tld/freshrss/` respectively. You'll need to instruct your reverse-proxy to redirect requests made to `https://example.tld/poker/` to your Self Host Planning Poker container, while rewriting the request so that it matches what it expects.Finally, you'll need to set the environment variable `APP_ROOT` to `/poker/`.
+Say for example that you want to deploy Self Host Planning Poker and FreshRSS on `https://example.tld/poker/` and `https://example.tld/freshrss/` respectively. You'll need to instruct your reverse-proxy to redirect requests made to `https://example.tld/poker/` to your Self Host Planning Poker container, while rewriting the request so that it matches the container's root (`http://poker/`). Finally, you'll need to set the environment variable `APP_ROOT` to `/poker/`.
 
 # Nginx
 
